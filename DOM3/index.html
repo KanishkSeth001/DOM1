@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+        main{
+            height: 100%;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: lightblue;
+        }
+        button{
+            font-family: monospace;
+            font-size: 20px;
+            border-radius: 7px;
+            padding: 20px 40px;
+            background-color: lightgreen;
+            cursor: pointer;
+            position: relative;
+            z-index: 1;
+        }
+        button:active{
+            scale: 0.95;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <button>Create Element</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

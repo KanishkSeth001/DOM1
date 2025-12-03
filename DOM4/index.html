@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+        main{
+            height: 100%;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: lightblue;
+
+        }
+
+        .card{
+            /* height: 300px; */
+            width: 500px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 50px 35px;
+        }
+        .card p {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 30px;
+            font-weight: 500;
+        }
+        .card p span{
+            color: royalblue;
+            font-weight: 600;
+        }
+        .outer{
+            height: 18px;
+            width: 100%;
+            background-color: rgb(192, 187, 187);
+            border-radius: 50px;
+
+        }
+        .inner{
+            height: 100%;
+            width: 0%;
+            border-radius: 50px;
+            background-color: rgb(99, 213, 99);
+        }
+        .bottom{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 20px;
+
+        }
+        .bottom h2{
+            font-size: 60px;
+        }
+        .bottom button {
+            padding: 12px 25px;
+            background-color: green;
+            color: white;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 600;
+            font-family:Arial, Helvetica, sans-serif;
+            border: none;
+            cursor: pointer;
+        }
+        .bottom button:active{
+            scale: 0.95;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="card">
+            <p>Click on button below to download <span>song.mp3</span> file</p>
+            <div class="outer">
+                <div class="inner"></div>
+            </div>
+            <div class="bottom">
+                <h2>0%</h2>
+                <button>Download</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
